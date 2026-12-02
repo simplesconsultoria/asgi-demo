@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/pizza-night",
+  "@type": "BreakingNewsUpdate",
+  "UID": "327edb5dc6364de6ac74692325d1e94e",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p>Dinner at Basilico tonight. Pizza for everyone.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-30T18:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-30T18:30:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "pizza-night",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Pizza night",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

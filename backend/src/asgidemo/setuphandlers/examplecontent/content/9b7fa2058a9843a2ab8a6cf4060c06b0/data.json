@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/officina-integrale",
+  "@type": "Image",
+  "UID": "9b7fa2058a9843a2ab8a6cf4060c06b0",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "officina-integrale",
+  "image": {
+    "blob_path": "9b7fa2058a9843a2ab8a6cf4060c06b0/image/officina-integrale.jpg",
+    "content-type": "image/jpeg",
+    "filename": "officina-integrale.jpg",
+    "height": 720,
+    "size": 65544,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Officina Integrale, home of the pasta workshop",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

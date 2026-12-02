@@ -1,0 +1,34 @@
+{
+  "@id": "/axolote-sprint-2026/blocks-schema-lands-in-volto",
+  "@type": "BreakingNewsUpdate",
+  "UID": "d3ea1dfde7b44cecb4a3918ba73e21ca",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"A quick discussion by the whiteboard\" src=\"resolveuid/a325d5ef4f52427b9c174a35b456e3ff/@@images/image/large\" /></p><p>The Volto side of the blocks schema endpoint was merged and released today. Piero merged the refactoring of Plone's components, the first step towards themeable blocks in Aurora.</p><p>The first release of plone-client is out too: a Python library, a command line, and an MCP server for Plone content.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-10-28T01:00:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-10-28T01:00:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "blocks-schema-lands-in-volto",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Blocks schema lands in Volto",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

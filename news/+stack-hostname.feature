@@ -1,0 +1,1 @@
+The local Docker stack answers on `STACK_HOSTNAME`, which defaults to this machine's address on the local network, so other people can follow the demo from their own devices. `make stack-start` prints the address to open. @ericof

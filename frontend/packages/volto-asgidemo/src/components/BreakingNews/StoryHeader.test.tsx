@@ -106,7 +106,7 @@ describe('StoryHeader', () => {
   it('puts the tag, title, standfirst and freshness together', () => {
     renderWithIntl(
       <StoryHeader
-        title="Brazil Elections 2026"
+        title="Salamina Sprint 2026"
         description="Live coverage."
         live
         readers={42}
@@ -115,7 +115,7 @@ describe('StoryHeader', () => {
       />,
     );
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Brazil Elections 2026' }),
+      screen.getByRole('heading', { level: 1, name: 'Salamina Sprint 2026' }),
     ).toBeTruthy();
     expect(screen.getByText('Live coverage.')).toBeTruthy();
     expect(screen.getByText('Updated 5 min. ago')).toBeTruthy();

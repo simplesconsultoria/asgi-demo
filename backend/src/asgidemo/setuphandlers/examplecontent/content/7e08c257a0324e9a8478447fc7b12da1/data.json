@@ -1,0 +1,34 @@
+{
+  "@id": "/axolote-sprint-2026/aurora-gets-its-first-theme-tech-event-speaks-spanish",
+  "@type": "BreakingNewsUpdate",
+  "UID": "7e08c257a0324e9a8478447fc7b12da1",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p>Dante pushed a first experiment of the Aurora theming story, on the <code>agave-update</code> branch. V\u00edctor merged the blocks schema for Aurora, and M\u00f3nica opened her first pull request: Spanish translations for collective.tech-event.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-10-29T01:00:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-10-29T01:00:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "aurora-gets-its-first-theme-tech-event-speaks-spanish",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Aurora gets its first theme, tech-event speaks Spanish",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

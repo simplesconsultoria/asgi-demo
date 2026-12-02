@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/typing",
+  "@type": "Image",
+  "UID": "18b706c8746c40e5ace0a9ce668cedde",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "typing",
+  "image": {
+    "blob_path": "18b706c8746c40e5ace0a9ce668cedde/image/typing.jpg",
+    "content-type": "image/jpeg",
+    "filename": "typing.jpg",
+    "height": 720,
+    "size": 103434,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Writing code between discussions",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

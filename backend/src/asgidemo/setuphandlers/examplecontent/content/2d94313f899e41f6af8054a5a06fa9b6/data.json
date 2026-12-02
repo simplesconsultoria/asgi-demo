@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/day-two-wrap-up",
+  "@type": "Image",
+  "UID": "2d94313f899e41f6af8054a5a06fa9b6",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "day-two-wrap-up",
+  "image": {
+    "blob_path": "2d94313f899e41f6af8054a5a06fa9b6/image/day-two-wrap-up.jpg",
+    "content-type": "image/jpeg",
+    "filename": "day-two-wrap-up.jpg",
+    "height": 720,
+    "size": 93528,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "The day two wrap-up",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

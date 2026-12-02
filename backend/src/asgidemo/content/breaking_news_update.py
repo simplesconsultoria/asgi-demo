@@ -2,7 +2,6 @@
 
 from asgidemo import _
 from datetime import datetime
-from datetime import UTC
 from plone.app.textfield import RichText
 from plone.dexterity.content import Item
 from plone.supermodel import model
@@ -10,13 +9,20 @@ from typing import Any
 from zope import schema
 from zope.interface import implementer
 
+import pytz
+
 
 def now_utc() -> datetime:
     """Default for an update's ``datetime`` field.
 
+    The timezone is pytz's UTC, not :data:`datetime.UTC`: plone.restapi
+    converts a new value to the timezone of the stored one by its pytz
+    ``zone`` name, so a stdlib timezone there breaks every REST write of the
+    field, plone.exportimport's import included.
+
     :returns: The current time, timezone-aware, in UTC.
     """
-    return datetime.now(UTC)
+    return datetime.now(pytz.utc)
 
 
 class IBreakingNewsUpdate(model.Schema):

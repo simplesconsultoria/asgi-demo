@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/the-office",
+  "@type": "Image",
+  "UID": "7f8a7d5966324a5c998b89e171286e18",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "the-office",
+  "image": {
+    "blob_path": "7f8a7d5966324a5c998b89e171286e18/image/the-office.jpg",
+    "content-type": "image/jpeg",
+    "filename": "the-office.jpg",
+    "height": 720,
+    "size": 94414,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "The sprint room at RedTurtle",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

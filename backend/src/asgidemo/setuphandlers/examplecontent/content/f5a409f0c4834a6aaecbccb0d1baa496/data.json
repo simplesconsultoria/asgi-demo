@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/standup-we-need-to-talk",
+  "@type": "BreakingNewsUpdate",
+  "UID": "f5a409f0c4834a6aaecbccb0d1baa496",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Tuesday's standup\" src=\"resolveuid/5cec49f84a0d49a082fb210e36bcb40a/@@images/image/large\" /></p><p>Today's theme is theming. V\u00edctor plans to merge the Aurora App pull request, which lets Aurora be deployed anywhere because it sticks to the frontend framework's standards. Everyone will need to rebase after it.</p><p>On the agenda: a marketing meeting at 11:00, a plone-client presentation at 14:00, the group photo at 15:00, and a pasta workshop at 18:30.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-12-01T08:50:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-12-01T08:50:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "standup-we-need-to-talk",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Standup: we need to talk",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

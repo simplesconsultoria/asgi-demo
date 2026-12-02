@@ -7,7 +7,9 @@
 #                                            │   LISTEN/NOTIFY fan-out)
 #                                            └─ silo (S3 blobs)
 #
-# Open http://asgi-demo.localhost/brazil-2026
+# The stack answers on STACK_HOSTNAME: `make stack-start` sets it to this
+# machine's address on the network, so others can follow the demo, and
+# prints the URL to open. Without make, it falls back to localhost.
 name: asgi-demo
 
 x-backend-environment: &backend-environment
@@ -35,7 +37,7 @@ services:
     labels:
       - traefik.enable=true
       - traefik.constraint-label=public
-      - traefik.http.routers.traefik-public-http.rule=Host(`traefik.asgi-demo.localhost`)
+      - traefik.http.routers.traefik-public-http.rule=Host(`traefik.localhost`)
       - traefik.http.routers.traefik-public-http.entrypoints=http
       - traefik.http.routers.traefik-public-http.service=api@internal
       - traefik.http.services.traefik-public.loadbalancer.server.port=8000
@@ -71,7 +73,7 @@ services:
       - traefik.http.services.svc-frontend.loadbalancer.server.port=3000
       # Routers
       ## /
-      - traefik.http.routers.rt-frontend.rule=Host(`asgi-demo.localhost`)
+      - traefik.http.routers.rt-frontend.rule=Host(`${STACK_HOSTNAME:-localhost}`)
       - traefik.http.routers.rt-frontend.entrypoints=http
       - traefik.http.routers.rt-frontend.service=svc-frontend
       - traefik.http.routers.rt-frontend.middlewares=gzip
@@ -122,11 +124,11 @@ services:
       ## VHM rewrite /++api++/ (also serves the stories' websockets,
       ## /++api++/++asgi++/breaking-news/<uid>)
       - "traefik.http.middlewares.mw-backend-vhm-api.replacepathregex.regex=^/\\+\\+api\\+\\+($$|/.*)"
-      - "traefik.http.middlewares.mw-backend-vhm-api.replacepathregex.replacement=/VirtualHostBase/http/asgi-demo.localhost/Plone/++api++/VirtualHostRoot$$1"
+      - "traefik.http.middlewares.mw-backend-vhm-api.replacepathregex.replacement=/VirtualHostBase/http/${STACK_HOSTNAME:-localhost}/Plone/++api++/VirtualHostRoot$$1"
 
       ## VHM rewrite /ClassicUI/
       - "traefik.http.middlewares.mw-backend-vhm-classic.replacepathregex.regex=^/ClassicUI($$|/.*)"
-      - "traefik.http.middlewares.mw-backend-vhm-classic.replacepathregex.replacement=/VirtualHostBase/http/asgi-demo.localhost/Plone/VirtualHostRoot/_vh_ClassicUI$$1"
+      - "traefik.http.middlewares.mw-backend-vhm-classic.replacepathregex.replacement=/VirtualHostBase/http/${STACK_HOSTNAME:-localhost}/Plone/VirtualHostRoot/_vh_ClassicUI$$1"
 
       ## Basic Authentication
       ### Note: all dollar signs in the hash need to be doubled for escaping.
@@ -136,13 +138,13 @@ services:
       - traefik.http.middlewares.mw-backend-auth.basicauth.headerField=X-Auth-ClassicUI
       - traefik.http.middlewares.mw-backend-auth.basicauth.users=admin:$$apr1$$uZPT5Fgu$$AmlIdamxT5ipBvPlsdfD70
       # Routers
-      - traefik.http.routers.rt-backend-api.rule=Host(`asgi-demo.localhost`) && (PathPrefix(`/++api++`))
+      - traefik.http.routers.rt-backend-api.rule=Host(`${STACK_HOSTNAME:-localhost}`) && (PathPrefix(`/++api++`))
       - traefik.http.routers.rt-backend-api.entrypoints=http
       - traefik.http.routers.rt-backend-api.service=svc-backend
       - traefik.http.routers.rt-backend-api.middlewares=gzip,mw-backend-vhm-api
 
       ## /ClassicUI
-      - traefik.http.routers.rt-backend-classic.rule=Host(`asgi-demo.localhost`) && PathPrefix(`/ClassicUI`)
+      - traefik.http.routers.rt-backend-classic.rule=Host(`${STACK_HOSTNAME:-localhost}`) && PathPrefix(`/ClassicUI`)
       - traefik.http.routers.rt-backend-classic.entrypoints=http
       - traefik.http.routers.rt-backend-classic.service=svc-backend
       - traefik.http.routers.rt-backend-classic.middlewares=gzip,mw-backend-auth,mw-backend-vhm-classic

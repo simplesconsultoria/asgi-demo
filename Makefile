@@ -19,6 +19,17 @@ VOLTO_VERSION := $(shell echo '$(REPOSITORY_SETTINGS)' | jq -r '.frontend.volto_
 PLONE_VERSION := $(shell echo '$(REPOSITORY_SETTINGS)' | jq -r '.backend.base_package_version')
 # Seconds between updates in stack-post-updates
 INTERVAL ?= 20
+# Host name the local stack answers to. By default, this machine's address on
+# the local network, so other people can follow the demo from their devices:
+# the interface of the default route on macOS, the first address on Linux.
+# Set it to use another name, for example STACK_HOSTNAME=localhost.
+ifndef STACK_HOSTNAME
+STACK_HOSTNAME := $(shell (ipconfig getifaddr "$$(route -n get default 2>/dev/null | awk '/interface:/ {print $$2}')" || hostname -I | awk '{print $$1}') 2>/dev/null)
+endif
+ifeq ($(strip $(STACK_HOSTNAME)),)
+STACK_HOSTNAME := localhost
+endif
+export STACK_HOSTNAME
 
 
 # We like colors
@@ -43,6 +54,7 @@ debug-settings:  ## Debug settings
 	@echo "PROJECT_NAME: $(PROJECT_NAME)"
 	@echo "VOLTO_VERSION: $(VOLTO_VERSION)"
 	@echo "PLONE_VERSION: $(PLONE_VERSION)"
+	@echo "STACK_HOSTNAME: $(STACK_HOSTNAME)"
 
 ###########################################
 # Frontend
@@ -174,14 +186,14 @@ stack-recreate-site:  ## Local Stack: Delete the site and create it again with t
 	DELETE_EXISTING=true VOLTO_VERSION=$(VOLTO_VERSION) PLONE_VERSION=$(PLONE_VERSION) docker compose -f docker-compose.yml run --build --rm backend-init
 
 .PHONY: stack-post-updates
-stack-post-updates:  ## Local Stack: Post a live update to the example story every INTERVAL seconds (default 20)
-	uv run --script backend/scripts/post_updates.py --interval $(INTERVAL)
+stack-post-updates:  ## Local Stack: Post a live update to the Salamina Sprint story every INTERVAL seconds (default 20)
+	uv run --script backend/scripts/post_updates.py --url "http://$(STACK_HOSTNAME)" --interval $(INTERVAL)
 
 .PHONY: stack-start
-stack-start:  ## Local Stack: Start Services
+stack-start:  ## Local Stack: Start Services on STACK_HOSTNAME (default: this machine's address on the network)
 	@echo "Start local Docker stack"
 	VOLTO_VERSION=$(VOLTO_VERSION) PLONE_VERSION=$(PLONE_VERSION) docker compose -f docker-compose.yml up -d --build
-	@echo "Now visit: http://asgi-demo.localhost"
+	@echo "Now visit: http://$(STACK_HOSTNAME)"
 
 .PHONY: stack-status
 stack-status:  ## Local Stack: Check Status

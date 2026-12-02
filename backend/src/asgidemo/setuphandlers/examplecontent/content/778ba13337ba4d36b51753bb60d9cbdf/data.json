@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/ferrara-by-night",
+  "@type": "BreakingNewsUpdate",
+  "UID": "778ba13337ba4d36b51753bb60d9cbdf",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Christmas lights over a street in Ferrara\" src=\"resolveuid/34af41bc45ed4ecb9555ba61631b3959/@@images/image/large\" /></p><p>The Christmas lights are already up in the old town.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-29T21:26:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-29T21:26:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "ferrara-by-night",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Ferrara by night",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

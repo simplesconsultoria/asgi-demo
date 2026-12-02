@@ -127,7 +127,7 @@ class TestAnnounce:
     def test_message_built_at_commit(self, story, add_update):
         """Adding an update queues nothing until the transaction commits."""
         txn = transaction.get()
-        update = add_update(body="<p>Polls open.</p>")
+        update = add_update(body="<p>Standup at 9:30.</p>")
         assert messages_for(txn, update) == []
         run_before_commit_hooks(txn)
         queued = messages_for(txn, update)
@@ -138,9 +138,9 @@ class TestAnnounce:
         """The message has fields set after the add event fired."""
         txn = transaction.get()
         update = add_update()
-        update.title = "Polls open, turnout high"
+        update.title = "Standup done, coding starts"
         run_before_commit_hooks(txn)
-        assert messages_for(txn, update)[0]["title"] == "Polls open, turnout high"
+        assert messages_for(txn, update)[0]["title"] == "Standup done, coding starts"
 
     def test_other_content_queues_nothing(self, portal):
         """Only updates are announced."""

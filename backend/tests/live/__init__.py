@@ -2,8 +2,8 @@
 
 STORY = {
     "type": "BreakingNews",
-    "id": "brazil-2026",
-    "title": "Brazil Elections 2026",
+    "id": "salamina-sprint-2026",
+    "title": "Salamina Sprint 2026",
 }
 
 PRIVATE_STORY = {
@@ -16,8 +16,8 @@ IMAGE_FOLDER = {"type": "Document", "id": "images", "title": "Images"}
 
 UPDATE = {
     "type": "BreakingNewsUpdate",
-    "id": "polls-open",
-    "title": "Polls open across the country",
+    "id": "first-standup",
+    "title": "The first standup at RedTurtle",
 }
 
 # A 1x1 transparent PNG.

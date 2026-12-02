@@ -1,0 +1,61 @@
+{
+  "@id": "/cerrado-sprint-2026",
+  "@type": "BreakingNews",
+  "UID": "1e36831ddf1f42298fc6a44d840a6246",
+  "allow_discussion": null,
+  "changeNote": "",
+  "contributors": [],
+  "created": "2026-11-03T12:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "Four days in Bras\u00edlia: Aurora for newcomers, accessibility, and a Volto release from the sprint room. 3 to 6 November 2026.",
+  "effective": "2026-11-03T12:30:00+00:00",
+  "exclude_from_nav": false,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "cerrado-sprint-2026",
+  "image": {
+    "blob_path": "1e36831ddf1f42298fc6a44d840a6246/image/a-modern-frontend.jpg",
+    "content-type": "image/jpeg",
+    "filename": "a-modern-frontend.jpg",
+    "height": 720,
+    "size": 45585,
+    "width": 1280
+  },
+  "image_caption": "A modern, standards-based frontend for Plone",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "live": false,
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "title": "Cerrado Sprint 2026",
+  "type_title": "Breaking News",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2026-12-02T11:45:17+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2026-12-02T11:45:17+00:00"
+      }
+    ]
+  },
+  "working_copy": null,
+  "working_copy_of": null
+}

@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/more-lego",
+  "@type": "BreakingNewsUpdate",
+  "UID": "fd8aa92ca907481685a54ff43a2bc777",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Another Lego set on the office shelves\" src=\"resolveuid/ccd916dc28f54bfb876f328782de26ae/@@images/image/large\" /></p><p>The office shelves hold more Lego sets than we expected.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-12-01T17:07:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-12-01T17:07:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "more-lego",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "More Lego",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

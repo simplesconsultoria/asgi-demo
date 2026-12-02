@@ -4,222 +4,186 @@
   "UID": "plone_site_root",
   "allow_discussion": null,
   "blocks": {
-    "47c92ffe-c201-493c-97c9-a2d4e0beab69": {
+    "2519f9e6-8cdf-4f6f-8cfd-8d69214dfaf4": {
       "@type": "slate",
-      "plaintext": "Plone is a powerful content management system built on a rock-solid application stack written in the Python and JavaScript programming languages.",
+      "plaintext": "The stories are based on the sprints' public notes. Photos of the Axolote and Cerrado sprints: Plone Foundation on Flickr, CC BY-NC 4.0. Photos of the Salamina Sprint: \u00c9rico Andrei. The source code is on GitHub.",
       "value": [
         {
           "children": [
             {
-              "text": "Plone is a powerful content management system built on a rock-solid application stack written in the "
+              "text": "The stories are based on the sprints' public notes. Photos of the Axolote and Cerrado sprints: Plone Foundation on Flickr, CC BY-NC 4.0. Photos of the Salamina Sprint: \u00c9rico Andrei. The source code is on "
             },
             {
               "children": [
                 {
-                  "text": "Python"
+                  "text": "GitHub"
                 }
               ],
-              "type": "em"
+              "data": {
+                "url": "https://github.com/simplesconsultoria/asgi-demo"
+              },
+              "type": "link"
             },
             {
-              "text": " and "
-            },
-            {
-              "children": [
-                {
-                  "text": "JavaScript"
-                }
-              ],
-              "type": "em"
-            },
-            {
-              "text": " programming languages."
+              "text": "."
             }
           ],
           "type": "p"
         }
       ]
     },
-    "5f31e9e4-173f-4ec1-ab48-64e9e2789b76": {
-      "@type": "title"
+    "27daa29f-06b7-4c8c-a52d-4b12ea926ee7": {
+      "@type": "slate",
+      "plaintext": "PNN follows the Plone community's sprints as they happen: who is there, what they are building, and what they eat along the way.",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "PNN follows the Plone community's sprints as they happen: who is there, what they are building, and what they eat along the way."
+            }
+          ],
+          "type": "p"
+        }
+      ]
     },
-    "68357972-bd25-47e2-a098-c7932a923182": {
-      "@type": "image",
-      "alt": "Plone Foundation Logo",
+    "36468e6d-d310-4398-8378-b97f2cbbeffd": {
+      "@type": "slate",
+      "plaintext": "Live now",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Live now"
+            }
+          ],
+          "type": "h2"
+        }
+      ]
+    },
+    "64e2cd7f-0a3b-4b3f-a157-a3f6a66878ea": {
+      "@type": "slate",
+      "plaintext": "Earlier coverage",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Earlier coverage"
+            }
+          ],
+          "type": "h2"
+        }
+      ]
+    },
+    "6fbc0dce-c1ee-4c40-991a-dcfb0dd4308f": {
+      "@type": "teaser",
+      "description": "Live from Ferrara: the Plone community sprints on Aurora at RedTurtle, from 30 November to 4 December 2026.",
+      "head_title": "Live from Ferrara, Italy",
       "href": [
         {
-          "@id": "https://plone.org/foundation",
-          "title": "plone.org/foundation"
+          "@id": "resolveuid/da1eab4ed5144122aece60ef974b0240",
+          "@type": "BreakingNews",
+          "description": "Live from Ferrara: the Plone community sprints on Aurora at RedTurtle, from 30 November to 4 December 2026.",
+          "hasPreviewImage": true,
+          "image_field": "image",
+          "title": "Salamina Sprint 2026"
         }
       ],
-      "image_field": "image",
-      "url": "resolveuid/a58ccead718140c1baa98d43595fc3e6"
+      "overwrite": true,
+      "styles": {
+        "align": "left"
+      },
+      "title": "Salamina Sprint 2026"
     },
-    "ae41d44d-c4b1-426c-acf6-2e28cb9a97a0": {
+    "800bc360-8786-4865-970a-3ef5bd84e605": {
+      "@type": "gridBlock",
+      "blocks": {
+        "65ba0c60-a6a0-4bde-b454-f968525c8195": {
+          "@type": "teaser",
+          "description": "Five days of Plone in Oaxaca, Mexico: Aurora, a schema for every block, and Day of the Dead in the streets. 26 to 30 October 2026.",
+          "head_title": "Oaxaca, Mexico",
+          "href": [
+            {
+              "@id": "resolveuid/eff9625649914423b49de577d3e1a3d6",
+              "@type": "BreakingNews",
+              "description": "Five days of Plone in Oaxaca, Mexico: Aurora, a schema for every block, and Day of the Dead in the streets. 26 to 30 October 2026.",
+              "hasPreviewImage": true,
+              "image_field": "image",
+              "title": "Axolote Sprint 2026"
+            }
+          ],
+          "overwrite": true,
+          "styles": {
+            "align": "left"
+          },
+          "title": "Axolote Sprint 2026"
+        },
+        "b239ff1f-f27b-4ac8-a924-394190f1cc43": {
+          "@type": "teaser",
+          "description": "Four days in Bras\u00edlia: Aurora for newcomers, accessibility, and a Volto release from the sprint room. 3 to 6 November 2026.",
+          "head_title": "Bras\u00edlia, Brazil",
+          "href": [
+            {
+              "@id": "resolveuid/1e36831ddf1f42298fc6a44d840a6246",
+              "@type": "BreakingNews",
+              "description": "Four days in Bras\u00edlia: Aurora for newcomers, accessibility, and a Volto release from the sprint room. 3 to 6 November 2026.",
+              "hasPreviewImage": true,
+              "image_field": "image",
+              "title": "Cerrado Sprint 2026"
+            }
+          ],
+          "overwrite": true,
+          "styles": {
+            "align": "left"
+          },
+          "title": "Cerrado Sprint 2026"
+        }
+      },
+      "blocks_layout": {
+        "items": [
+          "b239ff1f-f27b-4ac8-a924-394190f1cc43",
+          "65ba0c60-a6a0-4bde-b454-f968525c8195"
+        ]
+      }
+    },
+    "d5130ac3-2cae-4805-a0a2-d6b08e899a69": {
+      "@type": "title"
+    },
+    "ef899cfd-1696-419d-90a4-4662681a8abb": {
       "@type": "slate",
-      "plaintext": "Find out more about Plone",
+      "plaintext": "PNN is a demo of Plone 6.2 served by ploneasgi. Open a live story and new updates appear as they are published, pushed to your browser over a websocket, with the number of people reading along. The content is stored in PostgreSQL, through zodb-pgjsonb and plone.pgcatalog.",
       "value": [
         {
           "children": [
             {
-              "text": "Find out more about Plone"
+              "text": "PNN is a demo of Plone 6.2 served by "
+            },
+            {
+              "children": [
+                {
+                  "text": "ploneasgi"
+                }
+              ],
+              "data": {
+                "url": "https://github.com/simplesconsultoria/ploneasgi"
+              },
+              "type": "link"
+            },
+            {
+              "text": ". Open a live story and new updates appear as they are published, pushed to your browser over a websocket, with the number of people reading along. The content is stored in PostgreSQL, through zodb-pgjsonb and plone.pgcatalog."
             }
           ],
-          "type": "h3"
+          "type": "p"
         }
       ]
     },
-    "d9707a27-2565-4d7d-9daa-6c61d60ce8fd": {
+    "f018e106-54e0-42ce-9505-86ec35fe368d": {
       "@type": "slate",
-      "plaintext": " The features of Plone   Plone Documentation   Plone Training   Plone Community Forum   Add-ons for Plone (backend)   Add-ons for Volto (frontend) ",
+      "plaintext": "About PNN",
       "value": [
         {
           "children": [
             {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "The features of Plone"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://plone.org/why-plone/features"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Plone Documentation"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://docs.plone.org/"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Plone Training"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://training.plone.org/"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Plone Community Forum"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://community.plone.org/"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Add-ons for Plone (backend)"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://github.com/collective/awesome-plone#readme"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Add-ons for Volto (frontend)"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://github.com/collective/awesome-volto#readme"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            }
-          ],
-          "type": "ul"
-        }
-      ]
-    },
-    "e5ace182-3746-472c-ad81-696425a2b161": {
-      "@type": "slate",
-      "plaintext": "Welcome to your new Plone site!",
-      "value": [
-        {
-          "children": [
-            {
-              "text": "Welcome to your new Plone site!"
+              "text": "About PNN"
             }
           ],
           "type": "h2"
@@ -229,39 +193,41 @@
   },
   "blocks_layout": {
     "items": [
-      "5f31e9e4-173f-4ec1-ab48-64e9e2789b76",
-      "e5ace182-3746-472c-ad81-696425a2b161",
-      "ae41d44d-c4b1-426c-acf6-2e28cb9a97a0",
-      "47c92ffe-c201-493c-97c9-a2d4e0beab69",
-      "d9707a27-2565-4d7d-9daa-6c61d60ce8fd",
-      "68357972-bd25-47e2-a098-c7932a923182"
+      "d5130ac3-2cae-4805-a0a2-d6b08e899a69",
+      "27daa29f-06b7-4c8c-a52d-4b12ea926ee7",
+      "36468e6d-d310-4398-8378-b97f2cbbeffd",
+      "6fbc0dce-c1ee-4c40-991a-dcfb0dd4308f",
+      "64e2cd7f-0a3b-4b3f-a157-a3f6a66878ea",
+      "800bc360-8786-4865-970a-3ef5bd84e605",
+      "f018e106-54e0-42ce-9505-86ec35fe368d",
+      "ef899cfd-1696-419d-90a4-4662681a8abb",
+      "2519f9e6-8cdf-4f6f-8cfd-8d69214dfaf4"
     ]
   },
   "contributors": [],
   "creators": [
     "admin"
   ],
-  "description": "",
+  "description": "PNN follows the Plone community's sprints as they happen: who is there, what they are building, and what they eat along the way.",
   "effective": null,
-  "exclude_from_nav": false,
   "expires": null,
   "exportimport.constrains": {},
   "exportimport.conversation": [],
-  "exportimport.versions": {},
   "id": "Plone",
   "is_folderish": true,
-  "items_total": 0,
+  "items_total": 4,
   "language": "##DEFAULT##",
+  "layout": "document_view",
   "lock": {
     "locked": false,
     "stealable": true
   },
-  "parent": {},
   "review_state": null,
   "rights": "",
   "subjects": [],
-  "table_of_contents": null,
-  "title": "Project Title",
+  "title": "Plone News Network",
   "type_title": "Plone Site",
-  "workflow_history": {}
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
 }

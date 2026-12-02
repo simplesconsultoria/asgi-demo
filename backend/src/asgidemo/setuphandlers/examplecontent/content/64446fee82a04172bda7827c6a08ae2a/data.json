@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/who-is-doing-what",
+  "@type": "BreakingNewsUpdate",
+  "UID": "64446fee82a04172bda7827c6a08ae2a",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Sprinters around the Plone banner\" src=\"resolveuid/3e78011f4c5e4b96bf851b004ff75351/@@images/image/large\" /></p><p>First-time sprinters are looking around, frontend developers are taking on Aurora's theming, and Wagner is testing Aurora's accessibility. Philip wants to finish body classes for user roles in plone.restapi,, and Sabrina would love to work on blocks and content types.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-30T09:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-30T09:30:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "who-is-doing-what",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Who is doing what",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

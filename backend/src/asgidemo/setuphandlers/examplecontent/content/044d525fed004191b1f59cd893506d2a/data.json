@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/certified-pasta-makers",
+  "@type": "BreakingNewsUpdate",
+  "UID": "044d525fed004191b1f59cd893506d2a",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"A certificate for the course Fresh Pasta: From the basics to the table\" src=\"resolveuid/4fc60c85aebf45d39060f8ddc012c793/@@images/image/large\" /></p><p>Everyone left with a certificate for Fresh Pasta: From the basics to the table.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-12-01T20:35:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-12-01T20:35:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "certified-pasta-makers",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Certified pasta makers",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

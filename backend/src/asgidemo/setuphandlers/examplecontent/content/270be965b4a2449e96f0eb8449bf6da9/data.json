@@ -1,0 +1,34 @@
+{
+  "@id": "/axolote-sprint-2026/wrap-up-gracias-oaxaca",
+  "@type": "BreakingNewsUpdate",
+  "UID": "270be965b4a2449e96f0eb8449bf6da9",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Axolote sprinters cheer in the venue's courtyard\" src=\"resolveuid/1ebb64cfc3554054832e1bdc5ddd83d8/@@images/image/large\" /></p><p>Last wrap-up of the week. The blocks schema endpoint is in the latest Volto, and six add-ons already describe their blocks with it. Password reset landed in Aurora, the Spanish translations for tech-event are finished, and 22 static sites moved to Cloudflare.</p><p>Next stop: the Cerrado Sprint, in Bras\u00edlia, next week.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-10-30T22:00:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-10-30T22:00:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "wrap-up-gracias-oaxaca",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Wrap-up: gracias, Oaxaca",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

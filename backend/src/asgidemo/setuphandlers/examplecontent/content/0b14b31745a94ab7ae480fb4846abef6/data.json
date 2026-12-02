@@ -1,0 +1,34 @@
+{
+  "@id": "/salamina-sprint-2026/day-three-standup",
+  "@type": "BreakingNewsUpdate",
+  "UID": "0b14b31745a94ab7ae480fb4846abef6",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Wednesday's standup\" src=\"resolveuid/22a8c8dab72c4591b14b16fee2bb7e64/@@images/image/large\" /></p><p>V\u00edctor merged the Contents view and related pull requests, released them this morning and updated the Aurora demo site. Next on his list: favicon, translation metadata and other SEO work.</p><p>Today's work includes the users and groups control panel, the undo control panel, a CMSUI view for links and URL management, video and audio in Aurora, and Plone ASGI for websockets: the software this site runs on.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-12-02T08:58:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-12-02T08:58:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "day-three-standup",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Day three standup",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

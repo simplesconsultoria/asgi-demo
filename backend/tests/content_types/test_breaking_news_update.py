@@ -5,6 +5,9 @@ from plone import api
 from plone.api.exc import InvalidParameterError
 from plone.app.textfield.value import RichTextValue
 from plone.dexterity.fti import DexterityFTI
+from plone.restapi.interfaces import IDeserializeFromJson
+from zope.component import getMultiAdapter
+from zope.globalrequest import getRequest
 
 import pytest
 
@@ -61,8 +64,8 @@ class TestBreakingNewsUpdate:
         update = api.content.create(
             container=story,
             type=PORTAL_TYPE,
-            id="polls-open",
-            title="Polls open across the country",
+            id="first-standup",
+            title="The first standup at RedTurtle",
             body=RichTextValue("<p>Voting has started.</p>", "text/html", "text/html"),
         )
         yield update
@@ -92,6 +95,17 @@ class TestBreakingNewsUpdate:
         assert update.datetime == when
         api.content.delete(obj=update)
 
+    def test_datetime_set_through_restapi(self, update):
+        """plone.restapi can change the datetime of an update with the default.
+
+        It converts the new value to the stored value's timezone by its pytz
+        name; plone.exportimport's import goes through the same code.
+        """
+        deserializer = getMultiAdapter((update, getRequest()), IDeserializeFromJson)
+        with api.env.adopt_roles(["Manager"]):
+            deserializer(data={"datetime": "2026-12-02T10:00:00+01:00"})
+        assert update.datetime == datetime(2026, 12, 2, 9, 0, tzinfo=UTC)
+
     def test_indexed_by_datetime(self, story, update):
         """The listing sorts on the update's datetime without waking objects."""
         brains = api.content.find(
@@ -99,5 +113,5 @@ class TestBreakingNewsUpdate:
             portal_type=PORTAL_TYPE,
             sort_on="breaking_news_datetime",
         )
-        assert [b.getId for b in brains] == ["polls-open"]
+        assert [b.getId for b in brains] == ["first-standup"]
         assert brains[0].breaking_news_datetime is not None
