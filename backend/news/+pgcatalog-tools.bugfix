@@ -1,0 +1,1 @@
+The site root no longer answers with an error for logged-in editors and administrators. Switching the site to plone.pgcatalog catalogued portal tools as if they were content; those records are now removed every time the catalog is enabled or rebuilt. @ericof

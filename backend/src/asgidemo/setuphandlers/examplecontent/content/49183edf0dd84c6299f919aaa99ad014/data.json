@@ -1,0 +1,34 @@
+{
+  "@id": "/axolote-sprint-2026/catrina-and-catrin-night",
+  "@type": "BreakingNewsUpdate",
+  "UID": "49183edf0dd84c6299f919aaa99ad014",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Catrina and Catr\u00edn night\" src=\"resolveuid/85c4128a8604440f9487f703c5ec6617/@@images/image/large\" /></p><p>A few days before the Day of the Dead, the sprinters had their faces painted as Catrinas and Catr\u00edns. Oaxaca is covered in marigolds this week.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-10-30T01:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-10-30T01:30:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "catrina-and-catrin-night",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Catrina and Catr\u00edn night",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

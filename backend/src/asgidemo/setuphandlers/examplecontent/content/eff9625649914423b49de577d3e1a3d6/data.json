@@ -1,0 +1,61 @@
+{
+  "@id": "/axolote-sprint-2026",
+  "@type": "BreakingNews",
+  "UID": "eff9625649914423b49de577d3e1a3d6",
+  "allow_discussion": null,
+  "changeNote": "",
+  "contributors": [],
+  "created": "2026-10-26T15:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "Five days of Plone in Oaxaca, Mexico: Aurora, a schema for every block, and Day of the Dead in the streets. 26 to 30 October 2026.",
+  "effective": "2026-10-26T15:30:00+00:00",
+  "exclude_from_nav": false,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "axolote-sprint-2026",
+  "image": {
+    "blob_path": "eff9625649914423b49de577d3e1a3d6/image/sprinters-cheer.jpg",
+    "content-type": "image/jpeg",
+    "filename": "sprinters-cheer.jpg",
+    "height": 720,
+    "size": 157847,
+    "width": 1280
+  },
+  "image_caption": "Axolote sprinters cheer in the venue's courtyard",
+  "is_folderish": true,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "live": false,
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": "published",
+  "rights": "",
+  "subjects": [],
+  "title": "Axolote Sprint 2026",
+  "type_title": "Breaking News",
+  "version": "current",
+  "versioning_enabled": true,
+  "workflow_history": {
+    "simple_publication_workflow": [
+      {
+        "action": null,
+        "actor": "admin",
+        "comments": "",
+        "review_state": "private",
+        "time": "2026-12-02T11:45:17+00:00"
+      },
+      {
+        "action": "publish",
+        "actor": "admin",
+        "comments": "",
+        "review_state": "published",
+        "time": "2026-12-02T11:45:17+00:00"
+      }
+    ]
+  },
+  "working_copy": null,
+  "working_copy_of": null
+}

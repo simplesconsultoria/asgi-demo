@@ -15,11 +15,17 @@ Two reasons it is a separate step:
   database opens. In the process that created the site there was none yet,
   and a rebuild there indexes nothing; a fresh process finds the site.
 
-Running it again on a site that already uses plone.pgcatalog does nothing,
-unless ``REBUILD=1`` asks for a rebuild.
+plone.pgcatalog's rebuild also catalogs portal tools and PAS plugins
+(bluedynamics/plone-pgcatalog#279), and their records break the site root's
+listing for Managers. Every run removes them, so running the script again on
+an affected site cleans it.
+
+Running it again on a site that already uses plone.pgcatalog rebuilds
+nothing, unless ``REBUILD=1`` asks for a rebuild.
 """
 
 from AccessControl.SecurityManagement import newSecurityManager
+from asgidemo.catalog import uncatalog_non_content
 from Testing.makerequest import makerequest
 from zope.component.hooks import setSite
 
@@ -48,4 +54,9 @@ catalog = site.portal_catalog
 if not installed or REBUILD:
     catalog.clearFindAndRebuild()
     transaction.commit()
+
+removed = uncatalog_non_content(site)
+if removed:
+    transaction.commit()
+    print(f"{SITE_ID}: removed {len(removed)} records of objects that are not content")
 print(f"{SITE_ID}: {len(catalog.unrestrictedSearchResults())} objects in the catalog")

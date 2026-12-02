@@ -1,6 +1,8 @@
 import type { ConfigType } from '@plone/registry';
 import BreakingNewsView from '../components/BreakingNews/BreakingNewsView';
 import breakingNews from '../reducers/breakingNews';
+import megaphoneSVG from '@plone/volto/icons/megaphone.svg';
+import flashSVG from '@plone/volto/icons/flash.svg';
 
 declare module '@plone/types' {
   export interface SettingsConfig {
@@ -18,6 +20,13 @@ declare module '@plone/types' {
 
 export default function install(config: ConfigType) {
   config.views.contentTypesViews.BreakingNews = BreakingNewsView;
+
+  // Icons in the toolbar's Add menu and in the Contents view.
+  config.settings.contentIcons = {
+    ...config.settings.contentIcons,
+    BreakingNews: megaphoneSVG,
+    BreakingNewsUpdate: flashSVG,
+  };
 
   config.addonReducers = {
     ...config.addonReducers,

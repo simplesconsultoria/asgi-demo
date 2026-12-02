@@ -1,0 +1,34 @@
+{
+  "@id": "/cerrado-sprint-2026/victor-presents-aurora",
+  "@type": "BreakingNewsUpdate",
+  "UID": "d9c4db1c1b7f4ead8b3eb79226a2b661",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"The Plone Aurora presentation\" src=\"resolveuid/53623688828e4f6a82144906e504b486/@@images/image/large\" /></p><p>V\u00edctor's goals for the week: follow up the threads from Oaxaca, and get Aurora ready, with its editor, control panels, theming, and a way back to Volto.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-03T17:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-03T17:30:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "victor-presents-aurora",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "V\u00edctor presents Aurora",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

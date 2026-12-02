@@ -1,0 +1,34 @@
+{
+  "@id": "/cerrado-sprint-2026/newcomers-on-aurora",
+  "@type": "BreakingNewsUpdate",
+  "UID": "83f88ec72e3e4edeae08ac0c290d6a2c",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"Sprinters at work\" src=\"resolveuid/323eda6d38574a5e97f5846af81d0e26/@@images/image/large\" /></p><p>A CEUB student who came from Angular worked with Matheus on Aurora's Summary block. Interlegis and V\u00edctor discussed moving Portal Modelo, the platform of Brazil's legislative houses, to Aurora.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-04T21:00:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-04T21:00:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "newcomers-on-aurora",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Newcomers on Aurora",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

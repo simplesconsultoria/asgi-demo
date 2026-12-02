@@ -16,135 +16,155 @@ story already has are skipped, so a second run picks up where the first
 stopped. Ctrl-C stops it at once.
 
 The credentials come from ``PLONE_CLIENT_USERNAME`` and
-``PLONE_CLIENT_PASSWORD`` (default ``admin``/``admin``). The events and
-figures are fictional, like the rest of the example story.
+``PLONE_CLIENT_PASSWORD`` (default ``admin``/``admin``), and the site's
+URL from ``--url`` or ``PLONE_URL``. Without either, it is the local Docker
+stack: ``http://`` plus ``STACK_HOSTNAME``, or this machine's address on the
+local network, as ``make stack-start`` uses. The
+updates continue the Salamina Sprint story from its third day, based on
+the sprint's public notes.
 """
 
 from plone_client import PloneClient
 from plone_client.exceptions import PloneClientError
 
 import argparse
+import html
 import os
+import socket
 import sys
 import time
 
 
 UPDATES: list[dict[str, str]] = [
     {
-        "title": "Good evening, we are back",
-        "body": "Our live coverage continues tonight with reactions to the "
-        "first-round result and the start of the second-round campaign.",
-        "image": "newsroom",
+        "title": "Back at it",
+        "body": "Laptops open again after the standup. The theming "
+        "discussion from yesterday goes on this morning.",
+        "image": "coding",
     },
     {
-        "title": "Electoral court publishes final turnout",
-        "body": "Turnout closed at 79.4%, slightly above the last general "
-        "election. Abstention was highest in the North region.",
-        "image": "turnout-chart",
+        "title": "Contents view under test",
+        "body": "Giulia is reviewing and testing Aurora's Contents view. "
+        "She found a few bugs and accessibility issues, and is working on them.",
     },
     {
-        "title": "Second-round campaigns relaunch",
-        "body": "Both campaigns held their first strategy meetings of the "
-        "runoff this afternoon. Free airtime on radio and TV starts on Friday.",
+        "title": "Video and audio in Aurora",
+        "body": "Matheus is adding video and audio to Aurora, next to his "
+        "accordion and grid block pull requests.",
+        "image": "typing",
     },
     {
-        "title": "Third-placed candidate stays neutral",
-        "body": "The candidate who finished third said the party will not "
-        "endorse anyone in the runoff and will let its voters decide.",
+        "title": "Users and groups, in one place",
+        "body": "Sabrina is implementing the single users and groups control "
+        "panel from Monday's PLIP.",
     },
     {
-        "title": "Markets react to the result",
-        "body": "The currency strengthened 1.2% against the dollar in "
-        "after-hours trading, and the main index futures point higher.",
+        "title": "An undo control panel",
+        "body": "Giulio is implementing the undo control panel for Aurora.",
     },
     {
-        "title": "First runoff poll out tomorrow",
-        "body": "Pollsters confirmed the first survey of the second round "
-        "will be released at 18:00 tomorrow.",
+        "title": "Links and URLs",
+        "body": "Ilaria is working on a CMSUI view to manage links and URLs.",
+        "image": "the-office",
     },
     {
-        "title": "Congress gets a new shape",
-        "body": "With every seat counted, no party holds more than 15% of "
-        "the Chamber of Deputies. Coalition talks are already under way.",
-        "image": "national-congress",
+        "title": "Filters for the listing block?",
+        "body": "Maik is finishing block style settings in the registry, and "
+        "wants to discuss whether filters belong in the upstream listing block.",
     },
     {
-        "title": "Fifteen states head to a runoff",
-        "body": "Twelve states chose their governor today. The other fifteen "
-        "go to a runoff on the same day as the presidential vote.",
-        "image": "results-map",
+        "title": "This story, live",
+        "body": "Érico is working on Plone ASGI and websockets today. It is "
+        "how this update reached your screen without a reload: two backends, "
+        "PostgreSQL LISTEN/NOTIFY between them, and a websocket to your browser.",
+        "image": "sprint-shirt",
     },
     {
-        "title": "Debate dates proposed",
-        "body": "Broadcasters proposed three runoff debates. Both campaigns "
-        "accepted two of them; the third is still being negotiated.",
-        "image": "debate-stage",
+        "title": "A demo site for companies",
+        "body": "Philip is writing the Aurora part of the body class feature, "
+        "and content for a company use case on the demo site.",
     },
     {
-        "title": "Voting machine audit completed",
-        "body": "Independent auditors found every sampled machine matched "
-        "its printed tally. The full report is due next week.",
-        "image": "voting-machine",
+        "title": "Docs, accessible",
+        "body": "Mack keeps the Aurora documentation site in step with this "
+        "week's merges, and is working on its accessibility.",
     },
     {
-        "title": "Supporters gather in the capitals",
-        "body": "Crowds are still celebrating in several state capitals. "
-        "Police report no incidents so far.",
-        "image": "celebration",
+        "title": "Spotted on the shelf",
+        "body": "Yet another Lego set: a racing car this time.",
+        "image": "lego-mclaren",
     },
     {
-        "title": "Ballots stored for the runoff",
-        "body": "Election officials began sealing and storing materials for "
-        "the second round, in four weeks' time.",
-        "image": "ballot-box",
+        "title": "Leftovers",
+        "body": "Some of last night's tortellini made it to the office.",
+        "image": "tortellini-tray",
     },
     {
-        "title": "Turnout campaign announced",
-        "body": "The electoral court will run a national campaign to bring "
-        "abstainers back to the polls for the runoff.",
-        "image": "polling-station",
-    },
-    {
-        "title": "Good night from Brasília",
-        "body": "That is all from us tonight. Coverage of the second round "
-        "starts tomorrow morning. Thank you for reading.",
-        "image": "sunset-over-brasilia",
+        "title": "Dinner at I Tri Scalin",
+        "body": "Tonight's dinner is at I Tri Scalin, a traditional "
+        "restaurant. Good night from Ferrara.",
     },
 ]
 
 
-def image_uids(client: PloneClient, folder: str) -> dict[str, str]:
-    """Map image ids to UIDs, to link them from an update's body.
+def image_uids(client: PloneClient, folder: str) -> dict[str, tuple[str, str]]:
+    """Map image ids to UIDs and titles, to show them in an update's body.
 
     :param client: The plone-client client.
     :param folder: The path of the folder holding the images.
-    :returns: Image id to UID; empty when the folder does not exist.
+    :returns: Image id to ``(UID, title)``; empty when the folder does not exist.
     """
     if not client.content.exists(folder):
         return {}
     return {
-        item["@id"].rsplit("/", 1)[-1]: item["UID"]
+        item["@id"].rsplit("/", 1)[-1]: (item["UID"], item["title"])
         for item in client.content.children(
             folder, portal_type="Image", metadata_fields="UID"
         )
     }
 
 
-def body_html(entry: dict[str, str], uids: dict[str, str]) -> str:
+def body_html(entry: dict[str, str], uids: dict[str, tuple[str, str]]) -> str:
     """The update's body, with its image first when the site has it.
 
+    The image's title is its alternative text.
+
     :param entry: An entry from :data:`UPDATES`.
-    :param uids: Image id to UID, from :func:`image_uids`.
+    :param uids: Image id to ``(UID, title)``, from :func:`image_uids`.
     :returns: The body as HTML.
     """
-    html = f"<p>{entry['body']}</p>"
-    uid = uids.get(entry.get("image", ""))
-    if uid:
-        html = (
-            f'<p><img class="image-richtext" alt="" '
-            f'src="resolveuid/{uid}/@@images/image/large" /></p>{html}'
+    markup = f"<p>{entry['body']}</p>"
+    found = uids.get(entry.get("image", ""))
+    if found:
+        uid, title = found
+        markup = (
+            f'<p><img class="image-richtext" alt="{html.escape(title)}" '
+            f'src="resolveuid/{uid}/@@images/image/large" /></p>{markup}'
         )
-    return html
+    return markup
+
+
+def default_url() -> str:
+    """The site's URL when ``--url`` is not given.
+
+    ``PLONE_URL`` first, then the local Docker stack, which answers only on
+    ``STACK_HOSTNAME``: by default the address of the interface that holds the
+    default route, found by asking the system which source address a UDP
+    socket would use. Nothing is sent.
+
+    :returns: The URL.
+    """
+    if url := os.environ.get("PLONE_URL"):
+        return url
+    host = os.environ.get("STACK_HOSTNAME")
+    if not host:
+        try:
+            with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as probe:
+                probe.connect(("192.0.2.1", 80))
+                host = probe.getsockname()[0]
+        except OSError:
+            host = "localhost"
+    return f"http://{host}"
 
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
@@ -157,14 +177,18 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     )
     parser.add_argument(
         "--url",
-        default="http://asgi-demo.localhost",
+        default=default_url(),
         help="the site's URL (default: %(default)s)",
     )
     parser.add_argument(
-        "--story", default="brazil-2026", help="the story's path (default: %(default)s)"
+        "--story",
+        default="salamina-sprint-2026",
+        help="the story's path (default: %(default)s)",
     )
     parser.add_argument(
-        "--images", default="images", help="the images folder (default: %(default)s)"
+        "--images",
+        default="images/salamina-sprint-2026",
+        help="the images folder (default: %(default)s)",
     )
     parser.add_argument(
         "--interval",
@@ -201,9 +225,11 @@ def main(argv: list[str]) -> int:
             )
         }
         entries = [entry for entry in UPDATES if entry["title"] not in posted]
-        entries = entries[: max(args.count, 0)]
         if not entries:
             print(f"{args.story} already has every update.")
+        else:
+            print(f"{args.story}: {len(entries)} updates left to post.", flush=True)
+        entries = entries[: max(args.count, 0)]
         for position, entry in enumerate(entries, start=1):
             if position > 1:
                 time.sleep(args.interval)

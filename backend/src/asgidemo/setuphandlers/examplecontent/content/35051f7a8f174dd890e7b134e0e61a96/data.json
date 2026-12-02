@@ -1,0 +1,39 @@
+{
+  "@id": "/images/cerrado-sprint-2026/the-sprint-room",
+  "@type": "Image",
+  "UID": "35051f7a8f174dd890e7b134e0e61a96",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-03T12:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-03T12:30:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "the-sprint-room",
+  "image": {
+    "blob_path": "35051f7a8f174dd890e7b134e0e61a96/image/the-sprint-room.jpg",
+    "content-type": "image/jpeg",
+    "filename": "the-sprint-room.jpg",
+    "height": 720,
+    "size": 98235,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: Plone Foundation on Flickr, CC BY-NC 4.0 (https://www.flickr.com/photos/plone-foundation/albums/72177720336832779)",
+  "subjects": [],
+  "title": "The sprint room at CEUB",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

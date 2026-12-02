@@ -40,18 +40,18 @@ class TestSiteRelativeLinks:
     UID = "0123456789abcdef0123456789abcdef"
 
     def resolve(self, uid):
-        return "/images/ballot-box" if uid == self.UID else None
+        return "/images/lego-falcon" if uid == self.UID else None
 
     @pytest.mark.parametrize(
         "html,expected",
         [
             (
                 f'<img src="resolveuid/{UID}/@@images/image/large">',
-                '<img src="/images/ballot-box/@@images/image/large">',
+                '<img src="/images/lego-falcon/@@images/image/large">',
             ),
             (
                 f"<a href='../../resolveuid/{UID}'>x</a>",
-                "<a href='/images/ballot-box'>x</a>",
+                "<a href='/images/lego-falcon'>x</a>",
             ),
             (
                 '<img src="resolveuid/ffffffffffffffffffffffffffffffff">',
@@ -95,9 +95,9 @@ class TestSerialize:
         image = api.content.create(
             container=portal[IMAGE_FOLDER["id"]],
             type="Image",
-            id="ballot-box",
-            title="Ballot box",
-            image=NamedBlobImage(data=PNG, filename="ballot-box.png"),
+            id="lego-falcon",
+            title="Lego starship",
+            image=NamedBlobImage(data=PNG, filename="lego-falcon.png"),
         )
         yield image
         api.content.delete(obj=image, check_linkintegrity=False)
@@ -120,7 +120,7 @@ class TestSerialize:
         assert message["kind"] == "update"
         assert message["story"] == story.UID()
         assert message["uid"] == update.UID()
-        assert message["title"] == "Polls open across the country"
+        assert message["title"] == "The first standup at RedTurtle"
         assert "Voting has started." in message["body"]
         assert message["created"].endswith("+00:00")
         assert message["datetime"].endswith("+00:00")
@@ -133,4 +133,4 @@ class TestSerialize:
         """An image referenced by UID is sent as a path from the site root."""
         body = f'<p><img src="resolveuid/{image.UID()}/@@images/image/large"></p>'
         message = serialize(add_update(body=body), story)
-        assert 'src="/images/ballot-box/@@images/image/large"' in message["body"]
+        assert 'src="/images/lego-falcon/@@images/image/large"' in message["body"]

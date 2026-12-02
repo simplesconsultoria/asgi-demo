@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/bologna-centrale",
+  "@type": "Image",
+  "UID": "3a010e32656a4deb8860a5eff9f8ad7e",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "bologna-centrale",
+  "image": {
+    "blob_path": "3a010e32656a4deb8860a5eff9f8ad7e/image/bologna-centrale.jpg",
+    "content-type": "image/jpeg",
+    "filename": "bologna-centrale.jpg",
+    "height": 720,
+    "size": 44908,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Bologna Centrale, the last change before Ferrara",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

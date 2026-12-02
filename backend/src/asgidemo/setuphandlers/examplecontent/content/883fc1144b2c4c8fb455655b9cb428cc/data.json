@@ -1,0 +1,34 @@
+{
+  "@id": "/cerrado-sprint-2026/wrap-up-volto-19-7-0-ships-from-the-sprint",
+  "@type": "BreakingNewsUpdate",
+  "UID": "883fc1144b2c4c8fb455655b9cb428cc",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"The last afternoon of the sprint\" src=\"resolveuid/3e56d611d6654d66bc2ad47b2fd3b149/@@images/image/large\" /></p><p>Volto 19.7.0 is out, with a Personal tools menu driven by the backend, written here this week. A pull request turns the Plone Helm charts into a single chart with feature flags, and the accessibility work moves on to the Salamina Sprint, in Ferrara, at the end of the month.</p><p>Obrigado, Bras\u00edlia!</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-06T20:00:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-06T20:00:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "wrap-up-volto-19-7-0-ships-from-the-sprint",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Wrap-up: Volto 19.7.0 ships from the sprint",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

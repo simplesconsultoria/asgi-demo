@@ -4,7 +4,8 @@
 [![Black code style](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![CI](https://github.com/simplesconsultoria/asgi-demo/actions/workflows/main.yml/badge.svg)](https://github.com/simplesconsultoria/asgi-demo/actions/workflows/main.yml)
 
-A demo of ASGI with Plone and Volto: a live Breaking News page.
+A demo of ASGI with Plone and Volto: the Plone News Network (PNN), live
+coverage of the Plone community's sprints.
 
 Open a story and its updates arrive as they are published, without a reload.
 The page is served by Plone on [ploneasgi](https://github.com/simplesconsultoria/ploneasgi),
@@ -13,8 +14,13 @@ which holds each reader's websocket on the event loop instead of a worker thread
 ## How it works 🛰️
 
 -   **Content.** A `BreakingNews` story is a folder of `BreakingNewsUpdate` items.
-    The example content adds the story *Brazil Elections 2026* at `/brazil-2026`,
-    with 43 updates and the 10 images they use from `/images`.
+    The example content, in `backend/src/asgidemo/setuphandlers/examplecontent`,
+    holds three stories: *Salamina Sprint 2026*, live, at `/salamina-sprint-2026`,
+    and the finished coverage of the Axolote and Cerrado sprints. Their photos
+    live in `/images/<story>`. Change the content on a site and export it again
+    with `make -C backend update-example-content`; prepare new photos first with
+    `backend/scripts/prepare_photos.py`, which crops them to 16:9 and shrinks
+    them to 1280×720.
 -   **Storage.** The ZODB lives in PostgreSQL 18 through `zodb-pgjsonb`, with every
     blob in S3 ([silo](https://github.com/pgsty/silo)). The catalog is
     `plone.pgcatalog`.
@@ -91,7 +97,7 @@ The backend needs PostgreSQL and silo, which run in Docker.
     make frontend-start
     ```
 
-Then open http://localhost:3000/brazil-2026. 🎉
+Then open http://localhost:3000/salamina-sprint-2026. 🎉
 
 Volto's development proxy does not forward websockets, so in development the page
 connects straight to the backend, at `ws://localhost:8080/++asgi++`. Set
@@ -106,7 +112,8 @@ Deploy a local Docker Compose environment that includes the following.
 
 - Docker images for Backend and Frontend 🖼️
 - A Traefik router, two Plone backends, PostgreSQL 18 and silo 🗃️
-- Accessible at [http://asgi-demo.localhost](http://asgi-demo.localhost) 🌐
+- Accessible at this machine's address on the local network, so other people
+  can follow along from their own devices 🌐
 
 Run the following command in a shell session.
 
@@ -116,7 +123,12 @@ make stack-start
 
 On the first run, a one-off `backend-init` service creates the site with its
 example content and switches its catalog to `plone.pgcatalog`, before the
-backends start. Then open http://asgi-demo.localhost/brazil-2026. 🚀
+backends start. `make stack-start` prints the address to open. It uses this
+machine's address on the network; set `STACK_HOSTNAME` to use another name, for
+example `make stack-start STACK_HOSTNAME=localhost`. 🚀
+
+To post new updates to the live story while people watch, run
+`make stack-post-updates` (one every 20 seconds; change it with `INTERVAL=10`).
 
 To remove the stack and its data, run `make stack-rm`.
 

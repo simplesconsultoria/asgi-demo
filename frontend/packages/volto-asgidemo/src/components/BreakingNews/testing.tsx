@@ -29,8 +29,8 @@ export function makeUpdate(
     uid: 'update-uid',
     datetime: '2026-10-04T17:00:00+00:00',
     created: '2026-10-04T17:00:05+00:00',
-    title: 'Polls close',
-    body: '<p>Counting begins now.</p>',
+    title: 'Day one wrap-up',
+    body: '<p>Five accessibility issues opened.</p>',
     ...overrides,
   };
 }

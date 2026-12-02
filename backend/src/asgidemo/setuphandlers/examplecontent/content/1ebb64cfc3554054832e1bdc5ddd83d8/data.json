@@ -1,0 +1,39 @@
+{
+  "@id": "/images/axolote-sprint-2026/sprinters-cheer",
+  "@type": "Image",
+  "UID": "1ebb64cfc3554054832e1bdc5ddd83d8",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-10-26T15:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-10-26T15:30:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "sprinters-cheer",
+  "image": {
+    "blob_path": "1ebb64cfc3554054832e1bdc5ddd83d8/image/sprinters-cheer.jpg",
+    "content-type": "image/jpeg",
+    "filename": "sprinters-cheer.jpg",
+    "height": 720,
+    "size": 157847,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: Plone Foundation on Flickr, CC BY-NC 4.0 (https://www.flickr.com/photos/plone-foundation/albums/72177720336369528)",
+  "subjects": [],
+  "title": "Axolote sprinters cheer in the venue's courtyard",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

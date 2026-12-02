@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/tuesday-standup",
+  "@type": "Image",
+  "UID": "5cec49f84a0d49a082fb210e36bcb40a",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "tuesday-standup",
+  "image": {
+    "blob_path": "5cec49f84a0d49a082fb210e36bcb40a/image/tuesday-standup.jpg",
+    "content-type": "image/jpeg",
+    "filename": "tuesday-standup.jpg",
+    "height": 720,
+    "size": 89638,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Tuesday's standup",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

@@ -1,0 +1,39 @@
+{
+  "@id": "/images/cerrado-sprint-2026/morning-presentation",
+  "@type": "Image",
+  "UID": "b0139972a6484f0d8dc67b7a5db3aa58",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-03T12:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-03T12:30:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "morning-presentation",
+  "image": {
+    "blob_path": "b0139972a6484f0d8dc67b7a5db3aa58/image/morning-presentation.jpg",
+    "content-type": "image/jpeg",
+    "filename": "morning-presentation.jpg",
+    "height": 720,
+    "size": 120483,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: Plone Foundation on Flickr, CC BY-NC 4.0 (https://www.flickr.com/photos/plone-foundation/albums/72177720336832779)",
+  "subjects": [],
+  "title": "A morning presentation in the sprint room",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

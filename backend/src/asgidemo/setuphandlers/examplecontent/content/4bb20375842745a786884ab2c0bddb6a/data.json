@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/over-the-alps",
+  "@type": "Image",
+  "UID": "4bb20375842745a786884ab2c0bddb6a",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "over-the-alps",
+  "image": {
+    "blob_path": "4bb20375842745a786884ab2c0bddb6a/image/over-the-alps.jpg",
+    "content-type": "image/jpeg",
+    "filename": "over-the-alps.jpg",
+    "height": 720,
+    "size": 47603,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "The Alps from the plane",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

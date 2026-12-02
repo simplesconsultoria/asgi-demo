@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/chef-hats",
+  "@type": "Image",
+  "UID": "70bc2f275b1040fead45f9690af81a72",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "chef-hats",
+  "image": {
+    "blob_path": "70bc2f275b1040fead45f9690af81a72/image/chef-hats.jpg",
+    "content-type": "image/jpeg",
+    "filename": "chef-hats.jpg",
+    "height": 720,
+    "size": 102102,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Chef hats on at the pasta workshop",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

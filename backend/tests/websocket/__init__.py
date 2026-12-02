@@ -2,8 +2,8 @@
 
 STORY = {
     "type": "BreakingNews",
-    "id": "brazil-2026",
-    "title": "Brazil Elections 2026",
+    "id": "salamina-sprint-2026",
+    "title": "Salamina Sprint 2026",
 }
 
 PRIVATE_STORY = {
@@ -24,8 +24,8 @@ HIDDEN_STORY = {
 
 #: Updates added to the published story, oldest first.
 UPDATES = (
-    {"id": "polls-open", "title": "Polls open across the country"},
-    {"id": "turnout", "title": "Turnout passes 50% by noon"},
+    {"id": "first-standup", "title": "The first standup at RedTurtle"},
+    {"id": "pasta-workshop", "title": "Pasta workshop tonight"},
 )
 
 POLICY_VIOLATION = 1008

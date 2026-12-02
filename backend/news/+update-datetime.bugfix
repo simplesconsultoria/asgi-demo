@@ -1,0 +1,1 @@
+The date and time of a Breaking News update can be changed through the REST API, and example content with updates can be imported. A new update's default time used a timezone that plone.restapi could not convert to. @ericof

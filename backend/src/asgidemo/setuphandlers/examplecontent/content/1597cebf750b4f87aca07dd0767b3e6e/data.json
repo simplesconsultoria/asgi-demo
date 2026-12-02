@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/coding",
+  "@type": "Image",
+  "UID": "1597cebf750b4f87aca07dd0767b3e6e",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "coding",
+  "image": {
+    "blob_path": "1597cebf750b4f87aca07dd0767b3e6e/image/coding.jpg",
+    "content-type": "image/jpeg",
+    "filename": "coding.jpg",
+    "height": 720,
+    "size": 90855,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Sprinting at RedTurtle",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

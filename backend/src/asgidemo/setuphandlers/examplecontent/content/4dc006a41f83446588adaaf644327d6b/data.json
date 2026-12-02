@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/gelato",
+  "@type": "Image",
+  "UID": "4dc006a41f83446588adaaf644327d6b",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "gelato",
+  "image": {
+    "blob_path": "4dc006a41f83446588adaaf644327d6b/image/gelato.jpg",
+    "content-type": "image/jpeg",
+    "filename": "gelato.jpg",
+    "height": 720,
+    "size": 105594,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Gelato before bed",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

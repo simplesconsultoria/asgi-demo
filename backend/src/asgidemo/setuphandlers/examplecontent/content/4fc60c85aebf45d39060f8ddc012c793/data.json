@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/certificate",
+  "@type": "Image",
+  "UID": "4fc60c85aebf45d39060f8ddc012c793",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "certificate",
+  "image": {
+    "blob_path": "4fc60c85aebf45d39060f8ddc012c793/image/certificate.jpg",
+    "content-type": "image/jpeg",
+    "filename": "certificate.jpg",
+    "height": 720,
+    "size": 70460,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "A certificate for the course Fresh Pasta: From the basics to the table",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

@@ -1,0 +1,39 @@
+{
+  "@id": "/images/salamina-sprint-2026/wednesday-standup",
+  "@type": "Image",
+  "UID": "22a8c8dab72c4591b14b16fee2bb7e64",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-11-29T15:24:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-11-29T15:24:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "wednesday-standup",
+  "image": {
+    "blob_path": "22a8c8dab72c4591b14b16fee2bb7e64/image/wednesday-standup.jpg",
+    "content-type": "image/jpeg",
+    "filename": "wednesday-standup.jpg",
+    "height": 720,
+    "size": 100032,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:18+00:00",
+  "review_state": null,
+  "rights": "Photo: \u00c9rico Andrei",
+  "subjects": [],
+  "title": "Wednesday's standup",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

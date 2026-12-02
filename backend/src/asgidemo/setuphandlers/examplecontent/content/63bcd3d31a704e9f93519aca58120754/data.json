@@ -1,0 +1,34 @@
+{
+  "@id": "/cerrado-sprint-2026/cerrado-sprint-opens-in-brasilia",
+  "@type": "BreakingNewsUpdate",
+  "UID": "63bcd3d31a704e9f93519aca58120754",
+  "allow_discussion": null,
+  "body": {
+    "content-type": "text/html",
+    "data": "<p><img class=\"image-richtext\" alt=\"The sprint room at CEUB\" src=\"resolveuid/35051f7a8f174dd890e7b134e0e61a96/@@images/image/large\" /></p><p>The Cerrado Sprint starts today at CEUB, in Bras\u00edlia, and runs until Friday. PloneGov-BR and Simples Consultoria organise it for the Brazilian Plone community, as a follow-up to the Axolote Sprint.</p><p>Two topics lead the week: bringing new developers to Plone Aurora, and accessibility in Volto and Aurora.</p>",
+    "encoding": "utf-8"
+  },
+  "contributors": [],
+  "created": "2026-11-03T12:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "datetime": "2026-11-03T12:30:00+00:00",
+  "description": "",
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "cerrado-sprint-opens-in-brasilia",
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "",
+  "title": "Cerrado Sprint opens in Bras\u00edlia",
+  "type_title": "Breaking News Update",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

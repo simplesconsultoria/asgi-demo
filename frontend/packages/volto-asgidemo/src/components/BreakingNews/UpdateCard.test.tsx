@@ -8,12 +8,14 @@ describe('UpdateCard', () => {
     const { container } = renderWithIntl(
       <UpdateCard update={makeUpdate()} timeZone="America/Sao_Paulo" />,
     );
-    expect(screen.getByRole('heading', { name: 'Polls close' })).toBeTruthy();
+    expect(
+      screen.getByRole('heading', { name: 'Day one wrap-up' }),
+    ).toBeTruthy();
     expect(screen.getByText('14:00').getAttribute('dateTime')).toBe(
       '2026-10-04T17:00:00+00:00',
     );
     expect(container.querySelector('.bn-update-body p')?.textContent).toBe(
-      'Counting begins now.',
+      'Five accessibility issues opened.',
     );
   });
 

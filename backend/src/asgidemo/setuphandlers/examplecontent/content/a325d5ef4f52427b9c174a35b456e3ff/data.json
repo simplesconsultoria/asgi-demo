@@ -1,0 +1,39 @@
+{
+  "@id": "/images/axolote-sprint-2026/a-quick-discussion",
+  "@type": "Image",
+  "UID": "a325d5ef4f52427b9c174a35b456e3ff",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2026-10-26T15:30:00+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": "2026-10-26T15:30:00+00:00",
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "a-quick-discussion",
+  "image": {
+    "blob_path": "a325d5ef4f52427b9c174a35b456e3ff/image/a-quick-discussion.jpg",
+    "content-type": "image/jpeg",
+    "filename": "a-quick-discussion.jpg",
+    "height": 720,
+    "size": 121050,
+    "width": 1280
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2026-12-02T11:45:17+00:00",
+  "review_state": null,
+  "rights": "Photo: Plone Foundation on Flickr, CC BY-NC 4.0 (https://www.flickr.com/photos/plone-foundation/albums/72177720336369528)",
+  "subjects": [],
+  "title": "A quick discussion by the whiteboard",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

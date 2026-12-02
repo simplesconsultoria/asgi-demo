@@ -46,7 +46,7 @@ class TestRefused:
 
     def test_not_a_story(self, client, portal, socket_path):
         """The UID of other content is refused too."""
-        document = portal["brazil-2026"]["polls-open"]
+        document = portal["salamina-sprint-2026"]["first-standup"]
         with (
             pytest.raises(WebSocketDisconnect) as exc,
             client.websocket_connect(socket_path(document.UID())),
