@@ -1,0 +1,1 @@
+A teaser on the front page, or a teaser that links to another site, no longer makes the page fail to load. Teaser links given as full URLs are now looked up as paths inside the site, which plone.pgcatalog accepts. @ericof
